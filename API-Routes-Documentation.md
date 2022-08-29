@@ -4,7 +4,7 @@
 
 
 ![airbnb_dbdiagram](https://user-images.githubusercontent.com/93215380/187133490-42d81edc-9249-4bd5-971b-74d408b93fc4.png)
-g)
+
 
 ## API Documentation
 
