@@ -9,8 +9,8 @@
 * Users can update the information on their spot and delete their spot if it was once created.
 
 ## Reviews 
-*Non-Users/ Users are able to see the reviews of the spot. 
-*Users cannot create reviews for their own spots.
-*Users are able to create reviews for spots.
-*Users are able to create only 1 review per spot.
-*Users are able to delete/edit their reviews.
+* Non-Users/ Users are able to see the reviews of the spot. 
+* Users cannot create reviews for their own spots.
+* Users are able to create reviews for spots.
+* Users are able to create only 1 review per spot.
+* Users are able to delete/edit their reviews.
