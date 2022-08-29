@@ -1,4 +1,4 @@
-### FerdaBnB features
+# FerdaBnB Features
 
 ## User Authentication
 * Users can Sign up to make an account
